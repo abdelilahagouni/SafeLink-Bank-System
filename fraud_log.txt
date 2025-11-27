@@ -1,0 +1,24 @@
+---- FRAUD / CORRUPTED TRANSACTION ----
+Time      : Fri Nov 21 18:39:04 2025
+Data      : [MOBILE] FRODGIKGVa;TO=forbes;AMT=250.00
+Method    : PARITY
+Sent Bits : 1
+Calc Bits : 0
+----------------------------------------
+
+---- FRAUD / CORRUPTED TRANSACTION ----
+Time      : Fri Nov 21 21:13:34 2025
+Data      : [ATE] FVOM=forbes;TO=salma;A]T=250.00
+Method    : CHECKSUM
+Sent Bits : 217F
+Calc Bits : 1183
+----------------------------------------
+
+---- FRAUD / CORRUPTED TRANSACTION ----
+Time      : Fri Nov 21 23:04:20 2025
+Data      : [MOBILE] FROM=forbes;TO=sRalma;AMT=250.00
+Method    : PARITY
+Sent Bits : 1
+Calc Bits : 0
+----------------------------------------
+
